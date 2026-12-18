@@ -1,0 +1,112 @@
+{
+  "username": "rootgaira",
+  "name": "Abhishek",
+  "role": "Student",
+  "location": "Haldwani, India",
+  "photo": "profile/avatar.webp",
+  "accent": "red",
+  "about": [
+    {
+      "message": "building something useful, one commit at a time",
+      "date": "today"
+    },
+    {
+      "message": "learning full-stack development, AI/ML and systems",
+      "date": "this week"
+    },
+    {
+      "message": "shipped ScrapeShield, a self-healing scraper demo",
+      "date": "last month"
+    },
+    {
+      "message": "started the journey into code",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "JavaScript",
+    "Node.js",
+    "Python",
+    "C",
+    "C++",
+    "React",
+    "Next.js",
+    "PostgreSQL",
+    "Git",
+    "GitHub",
+    "Linux",
+    "Bash",
+    "FastAPI",
+    "TensorFlow",
+    "scikit-learn",
+    "Docker"
+  ],
+  "projects": [
+    {
+      "name": "ScrapeShield",
+      "url": "",
+      "description": "A self-healing web-scraper demo built for the Bright Data scraper hackathon.",
+      "language": "JavaScript",
+      "tags": [
+        "Web scraping",
+        "Automation",
+        "Bright Data"
+      ]
+    },
+    {
+      "name": "LinkPulse",
+      "url": "",
+      "description": "A link-management platform with analytics, rules and controlled redirects.",
+      "language": "TypeScript",
+      "tags": [
+        "Next.js",
+        "PostgreSQL",
+        "Analytics"
+      ]
+    },
+    {
+      "name": "F1 ML Lab",
+      "url": "",
+      "description": "A beginner-friendly Formula 1 data project exploring race insights with ML.",
+      "language": "Python",
+      "tags": [
+        "Machine learning",
+        "F1",
+        "Data"
+      ]
+    },
+    {
+      "name": "FinWiz",
+      "url": "",
+      "description": "A prototype concept for detecting and interrupting suspicious digital payments.",
+      "language": "Python",
+      "tags": [
+        "FinTech",
+        "Fraud detection",
+        "Prototype"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/rootgaira",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "",
+      "icon": "mail"
+    }
+  ]
+}
